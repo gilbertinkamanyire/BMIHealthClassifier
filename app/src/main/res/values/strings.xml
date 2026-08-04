@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Smart Health Management</string>
+    <string name="app_slogan">Track, Understand, Transform: Your Health, Your Metrics.</string>
+    <string name="splash_brand">Smart Health Management</string>
+    <string name="signup_create">Create Account</string>
+    <string name="signup_have_account">Already have an account? Sign in</string>
+    <string name="login_title">Welcome Back</string>
+    <string name="login_button">Login</string>
+    <string name="login_no_account">Don\'t have an account? Sign up</string>
+    <string name="error_fill_all_fields">Please fill all fields</string>
+    <string name="error_select_gender">Please select gender</string>
+    <string name="error_invalid_age">Invalid age</string>
+    <string name="error_email_exists">Email already exists</string>
+    <string name="error_invalid_credentials">Invalid email or password</string>
+    <string name="error_invalid_number">Invalid number</string>
+    <string name="error_invalid_values">Please enter valid positive numbers</string>
+    <string name="signup_success">Account created! Please login.</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="height_cm">cm</string>
+    <string name="height_ft">ft</string>
+    <string name="weight_kg">kg</string>
+    <string name="weight_lbs">lbs</string>
+    <string name="calculate_now">Calculate Now</string>
+    <string name="view_logs">View Logs</string>
+    <string name="refresh_results">Refresh Results</string>
+    <string name="back_to_logs">Back to Logs</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="logout">Logout</string>
+    <string name="weight_goal">Weight Goal</string>
+    <string name="category_underweight">UNDERWEIGHT</string>
+    <string name="category_healthy">HEALTHY</string>
+    <string name="category_overweight">OVERWEIGHT</string>
+    <string name="category_obese">OBESE</string>
+    <string name="tip_underweight">🥛 Drink nutrient-rich meals regularly</string>
+    <string name="tip_healthy">🏃 Keep exercising and eat balanced meals</string>
+    <string name="tip_overweight">🥗 Add more vegetables and reduce sugar</string>
+    <string name="tip_obese">🥦 Consult a nutritionist and plan a diet</string>
+    <string name="edit_profile_title">Edit Name</string>
+    <string name="profile_subtitle">Weight-goal settings</string>
+    <string name="logs_title">Health Logs</string>
+    <string name="calculator_title">BMI Calculator</string>
+    <string name="result_title">Your Result</string>
+    <string name="error_email_not_found">Email not found</string>
+    <string name="reset_code_sent">Answer verified, resetting password</string>
+    <string name="error_reset_expired">Reset code expired</string>
+    <string name="error_invalid_code">Invalid reset code</string>
+    <string name="error_password_mismatch">Passwords do not match</string>
+    <string name="password_reset_success">Password reset successfully</string>
+    <string-array name="security_questions">
+        <item>What is your favorite color?</item>
+        <item>What is your pet\'s name?</item>
+        <item>What city were you born in?</item>
+        <item>What is your mother\'s maiden name?</item>
+        <item>What was your first school?</item>
+    </string-array>
+    <string name="forgot_title">Forgot Password?</string>
+    <string name="forgot_desc">Enter your email and answer your security question to reset your password.</string>
+    <string name="security_answer">Security Answer</string>
+    <string name="error_invalid_answer">Invalid security answer</string>
+    <string name="verify_and_reset">Verify &amp; Reset</string>
+    <string name="confirm_password_hint">Confirm Password</string>
+    <string name="terms_and_conditions">I agree to the Terms &amp; Conditions</string>
+    <string name="error_passwords_mismatch">Passwords do not match</string>
+    <string name="error_accept_terms">Please accept the Terms &amp; Conditions to continue</string>
+    <string name="error_security_questions_incomplete">Please answer all security questions</string>
+    <string name="set_security_questions_title">Set Security Questions</string>
+    <string name="save_questions">Save Questions</string>
+    <string name="back">Back</string>
+    <string name="security_question_1">Security Question 1</string>
+    <string name="security_question_2">Security Question 2</string>
+    <string name="security_question_3">Security Question 3</string>
+    <string name="answer_1">Answer 1</string>
+    <string name="answer_2">Answer 2</string>
+    <string name="answer_3">Answer 3</string>
+    <string name="questions_saved">Security questions saved. Please login.</string>
+    <string name="nav_calculator">Calculator</string>
+    <string name="nav_logs">Logs</string>
+    <string name="nav_profile">Profile</string>
+    <string name="view_details">View Details</string>
+    <string name="detail_height">Height</string>
+    <string name="detail_category">Category</string>
+    <string name="detail_notes">Notes</string>
+    <string name="settings_title">Settings</string>
+    <string name="help_support_title">Help &amp; Support</string>
+    <string name="about_title">About</string>
+    <string name="height_hint">Height (cm)</string>
+    <string name="height_label">Height</string>
+    <string name="dob_label">Date of Birth</string>
+    <string name="no_notes">No notes recorded</string>
+    <string name="bmi_details_title">BMI Details</string>
+    <string name="detail_bmi">BMI</string>
+    <string name="detail_weight">Weight</string>
+    <string name="desc_underweight">A BMI below 18.5 indicates underweight. You may need to increase your caloric intake with nutrient-dense foods and consider strength training.</string>
+    <string name="desc_healthy">A BMI between 18.5 and 24.9 is considered healthy. Maintain your current lifestyle with balanced nutrition and regular exercise.</string>
+    <string name="desc_overweight">A BMI between 25 and 29.9 indicates overweight. Focus on portion control, reduce processed foods, and increase physical activity.</string>
+    <string name="desc_obese">A BMI of 30 or above indicates obesity. Consult a healthcare provider and consider a structured diet and exercise plan.</string>
+    <string name="back_to_result">Back to Result</string>
+    <string name="settings_content">Manage your application preferences and notification settings here.</string>
+    <string name="help_support_content">Need help? Contact us at support@smarthealth.com or browse our FAQ for common questions.</string>
+    <string name="about_content">Smart Health Management v1.0\n\nBMI Health Classifier helps you track your Body Mass Index and overall health metrics. Calculate your BMI, view health tips, and keep a history of your progress.</string>
+</resources>

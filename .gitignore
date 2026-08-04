@@ -1,0 +1,61 @@
+*.apk
+*.ap_
+*.aab
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Build directories
+build/
+*/build/
+
+# Gradle
+.gradle/
+buildOutputMapping.json
+gradle.properties
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio
+/.idea/
+/.run/
+/.capilot/
+/.vscode/
+/native/
+
+# Keystore files
+*.jks
+*.keystore
+
+# External native build folder
+.cpp/
+
+# Google Services
+google-services.json
+
+# Firebase
+firebase-app.xml
+
+# Fastlane
+fastlane/report.xml
+fastlane/test_output
+
+# Version control
+vcs.xml
+
+# Lint
+*.xml_and_no_compress
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Sourcemaps
+*.map

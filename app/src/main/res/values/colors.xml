@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors -->
+    <color name="primary">#14B8A6</color> <!-- Teal/Green -->
+    <color name="primary_dark">#0F766E</color>
+    <color name="accent">#0EA5E9</color> <!-- Light Blue -->
+    
+    <!-- UI Colors -->
+    <color name="background_light">#F0F7FF</color> <!-- Very light blue background -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="grey_light">#F1F5F9</color>
+    <color name="grey">#94A3B8</color>
+    <color name="grey_dark">#334155</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="error">#EF4444</color>
+    
+    <!-- Specific components -->
+    <color name="dark_blue">#1E3A8A</color> <!-- Used for login, profile button, active toggles -->
+    
+    <!-- BMI Gauge Colors -->
+    <color name="bmi_underweight">#3B82F6</color> <!-- Blue -->
+    <color name="bmi_healthy">#10B981</color> <!-- Green -->
+    <color name="bmi_overweight">#F59E0B</color> <!-- Orange -->
+    <color name="bmi_obese">#EF4444</color> <!-- Red -->
+    <color name="bmi_gauge_bg">#E2E8F0</color>
+</resources>
