@@ -1,0 +1,42 @@
+@startuml
+!theme plain
+skinparam linetype ortho
+
+entity USERS {
+  INTEGER id <<PK>>
+  TEXT name
+  TEXT gender
+  INTEGER age
+  REAL height_cm
+  INTEGER date_of_birth
+  TEXT email
+  TEXT password
+  TEXT security_question
+  TEXT security_answer
+  TEXT security_question_2
+  TEXT security_answer_2
+  TEXT security_question_3
+  TEXT security_answer_3
+}
+
+entity HEALTH_LOGS {
+  INTEGER id <<PK>>
+  INTEGER user_id <<FK>>
+  INTEGER date
+  REAL bmi
+  REAL weight_kg
+  REAL weight_change_kg
+  REAL height_cm
+  TEXT category
+  TEXT notes
+}
+
+entity USER_GOALS {
+  INTEGER id <<PK>>
+  INTEGER user_id <<FK>>
+  REAL target_weight_kg
+}
+
+USERS ||--o{ HEALTH_LOGS : "has"
+USERS ||--o{ USER_GOALS : "has"
+@enduml

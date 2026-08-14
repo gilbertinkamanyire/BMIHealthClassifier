@@ -1,0 +1,42 @@
+erDiagram
+
+    USERS {
+        int id PK
+        string name
+        string gender
+        int age
+        float height_cm
+        int date_of_birth
+        string email
+        string password
+        string security_question
+        string security_answer
+        string security_question_2
+        string security_answer_2
+        string security_question_3
+        string security_answer_3
+    }
+
+    HEALTH_LOGS {
+        int id PK
+        int user_id FK
+        int date
+        float bmi
+        float weight_kg
+        float weight_change_kg
+        float height_cm
+        string category
+        string notes
+    }
+
+    USER_GOALS {
+        int id PK
+        int user_id FK
+        float target_weight_kg
+    }
+
+    USERS ||--o{ HEALTH_LOGS : "has"
+    HEALTH_LOGS }|--|| USERS : "belongs to"
+
+    USERS ||--o{ USER_GOALS : "has"
+    USER_GOALS }|--|| USERS : "belongs to"

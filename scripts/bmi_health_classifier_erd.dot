@@ -1,0 +1,13 @@
+digraph BMIHealthClassifier {
+    rankdir=LR;
+    node [shape=record, style=filled, fillcolor=lightgrey];
+
+    users [label="{users|<id> id : INTEGER PK\l<name> name : TEXT\l<gender> gender : TEXT\l<age> age : INTEGER\l<height_cm> height_cm : REAL\l<date_of_birth> date_of_birth : INTEGER\l<email> email : TEXT\l<password> password : TEXT\l<security_question> security_question : TEXT\l<security_answer> security_answer : TEXT\l<security_question_2> security_question_2 : TEXT\l<security_answer_2> security_answer_2 : TEXT\l<security_question_3> security_question_3 : TEXT\l<security_answer_3> security_answer_3 : TEXT\l}"];
+
+    health_logs [label="{health_logs|<id> id : INTEGER PK\l<user_id> user_id : INTEGER FK\l<date> date : INTEGER\l<bmi> bmi : REAL\l<weight_kg> weight_kg : REAL\l<weight_change_kg> weight_change_kg : REAL\l<height_cm> height_cm : REAL\l<category> category : TEXT\l<notes> notes : TEXT\l}"];
+
+    user_goals [label="{user_goals|<id> id : INTEGER PK\l<user_id> user_id : INTEGER FK\l<target_weight_kg> target_weight_kg : REAL\l}"];
+
+    user_goals:user_id -> users:id [label="belongs to"];
+    user_goals:user_id -> users:id [label="belongs to"];
+}
